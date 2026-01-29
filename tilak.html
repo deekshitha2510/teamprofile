@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tilak Reddy | Profile</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#7c3aed',
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="bg-gray-950 text-gray-100 flex items-center justify-center min-h-screen px-4">
+
+  <!-- MAIN CARD -->
+  <div class="w-full max-w-3xl bg-gray-900 rounded-2xl shadow-xl p-6 md:p-8 grid gap-6">
+
+    <!-- HEADER -->
+    <header class="text-center">
+      <h1 class="text-3xl md:text-4xl font-bold">Tilak Reddy</h1>
+      <p class="text-gray-400 text-sm md:text-base">
+        Software Engineer • Full-Stack
+      </p>
+    </header>
+
+    <!-- ABOUT -->
+    <section class="text-center">
+      <p class="text-gray-300 text-sm md:text-base leading-relaxed">
+        I enjoy building reliable software, learning how systems scale,
+        and solving problems that require careful design and optimization.
+      </p>
+    </section>
+
+    <!-- DIVIDER -->
+    <div class="h-px bg-gray-800"></div>
+
+    <!-- SKILLS + EXPERIENCE -->
+    <section class="grid md:grid-cols-2 gap-6 text-sm">
+
+      <!-- SKILLS -->
+      <div>
+        <h2 class="text-primary font-semibold mb-3">Skills</h2>
+        <div class="grid grid-cols-2 gap-2">
+          <span class="badge">C++</span>
+          <span class="badge">MERN Stack</span>
+          <span class="badge">Java</span>
+          <span class="badge">Python</span>
+          <span class="badge">REST APIs</span>
+        </div>
+      </div>
+
+      <!-- EXPERIENCE / INTERESTS -->
+      <div>
+        <h2 class="text-primary font-semibold mb-3">Experience & Interests</h2>
+        <ul class="space-y-2 text-gray-300">
+          <li>• Full-stack application development</li>
+          <li>• System design & optimization</li>
+          <li>• Problem solving & algorithms</li>
+        </ul>
+      </div>
+
+    </section>
+
+    <!-- DIVIDER -->
+    <div class="h-px bg-gray-800"></div>
+
+    <!-- CONTACT -->
+    <footer class="text-center text-sm text-gray-400">
+      <span class="mx-2">tilak@example.com</span> |
+      <span class="mx-2">github.com/tilakreddy</span> |
+      <span class="mx-2">linkedin.com/in/tilakreddy</span>
+    </footer>
+
+  </div>
+
+  <!-- REUSABLE STYLES -->
+  <style>
+    .badge {
+      @apply bg-gray-800 text-center py-1.5 rounded-md hover:bg-primary transition;
+    }
+  </style>
+
+</body>
+</html>
