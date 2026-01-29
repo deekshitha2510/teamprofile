@@ -1,0 +1,240 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vaishnavi - Profile</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+      color: #eee;
+      overflow-x: hidden;
+    }
+
+    /* Tech-style animated background */
+    body::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-image: radial-gradient(circle at 20% 20%, rgba(0,255,255,0.2) 0%, transparent 40%),
+                          radial-gradient(circle at 80% 30%, rgba(255,0,255,0.15) 0%, transparent 40%),
+                          repeating-linear-gradient(90deg, rgba(255,255,255,0.05) 0px, rgba(255,255,255,0.05) 1px, transparent 1px, transparent 40px),
+                          repeating-linear-gradient(0deg, rgba(255,255,255,0.05) 0px, rgba(255,255,255,0.05) 1px, transparent 1px, transparent 40px);
+      animation: moveBackground 30s linear infinite;
+      z-index: 0;
+    }
+
+    @keyframes moveBackground {
+      from { transform: translate(0,0); }
+      to { transform: translate(-200px,-200px); }
+    }
+
+    header {
+      position: relative;
+      z-index: 1;
+      background: rgba(0, 0, 0, 0.6);
+      color: #00e0ff;
+      text-align: center;
+      padding: 80px 20px;
+      border-bottom: 2px solid #00e0ff;
+      transition: background 0.5s ease-in-out;
+    }
+
+    header:hover {
+      background: rgba(0, 0, 0, 0.8);
+    }
+
+    header img {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      border: 5px solid #00e0ff;
+      margin-bottom: 20px;
+      transition: transform 0.3s ease;
+    }
+
+    header img:hover {
+      transform: scale(1.1);
+    }
+
+    header h1 {
+      margin: 10px 0;
+      font-size: 3em;
+      text-shadow: 0 0 15px #00e0ff;
+    }
+
+    header p {
+      font-size: 1.3em;
+      opacity: 0.8;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 40px auto;
+      padding: 0 20px;
+      z-index: 1;
+    }
+
+    section h2 {
+      font-size: 2em;
+      margin-bottom: 20px;
+      color: #00e0ff;
+      text-shadow: 0 0 10px #00e0ff;
+      text-align: center;
+    }
+
+    .badge {
+      background: rgba(0, 0, 0, 0.6);
+      border: 1px solid #00e0ff;
+      border-radius: 25px;
+      padding: 12px 25px;
+      box-shadow: 0 0 12px rgba(0, 224, 255, 0.5);
+      font-weight: bold;
+      color: #00e0ff;
+      margin: 8px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .badge:hover {
+      transform: scale(1.1);
+      box-shadow: 0 0 20px rgba(0, 224, 255, 0.8);
+    }
+
+    .badge-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      padding: 20px;
+    }
+
+    .projects {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .project {
+      background: rgba(0, 0, 0, 0.7);
+      border: 1px solid #00e0ff;
+      border-radius: 15px;
+      padding: 20px;
+      box-shadow: 0 0 20px rgba(0, 224, 255, 0.6);
+      width: 45%;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .project:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 0 30px rgba(0, 224, 255, 0.8);
+    }
+
+    .project h3 {
+      font-size: 1.8em;
+      color: #00e0ff;
+      margin-bottom: 10px;
+    }
+
+    .project p {
+      font-size: 1.1em;
+    }
+
+    .contact {
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    .contact a {
+      display: inline-block;
+      margin: 15px;
+      padding: 12px 25px;
+      background: linear-gradient(135deg, #00e0ff 0%, #6a11cb 100%);
+      color: #fff;
+      border-radius: 30px;
+      text-decoration: none;
+      transition: background 0.3s ease, box-shadow 0.3s ease;
+      box-shadow: 0 0 15px rgba(0, 224, 255, 0.6);
+    }
+
+    .contact a:hover {
+      background: linear-gradient(135deg, #6a11cb 0%, #00e0ff 100%);
+      box-shadow: 0 0 25px rgba(0, 224, 255, 0.9);
+    }
+
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="https://via.placeholder.com/160" alt="Vaishnavi">
+    <h1>Vaishnavi</h1>
+    <p>Techno-Crafter | Crafting Beautiful Interfaces</p>
+  </header>
+
+  <div class="container">
+    <section>
+      <h2>About Me</h2>
+      <p>
+        I’m a Data enthusiast, currently interning at HSBC where I transform data into impactful insights. When I’m not diving into numbers, you’ll find me editing videos that tell engaging stories or playing guitar, where I find rhythm in both the strings and life. Merging data, creativity, and innovation is my passion, whether it's building algorithms, editing visuals, or composing melodies. Let’s create something extraordinary together!
+      </p>
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+      <div class="badge-container">
+        <div class="badge">HTML5</div>
+        <div class="badge">CSS3</div>
+        <div class="badge">Python</div>
+        <div class="badge">UI/UX Design</div>
+        <div class="badge">Machine Learning</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Creative Skills</h2>
+      <div class="badge-container">
+        <div class="badge">Video Editing</div>
+        <div class="badge">Code Crafter</div>
+        <div class="badge">Project Design</div>
+        <div class="badge">Guitar Rizz</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+      <div class="projects">
+        <div class="project">
+          <h3>Portfolio Website</h3>
+          <p>A sleek personal portfolio built with React, showcasing creative projects with modern animations.</p>
+        </div>
+        <div class="project">
+          <h3>E-Commerce UI</h3>
+          <p>Designed and developed a responsive shopping interface with smooth transitions and easy navigation.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact">
+      <h2>Get in Touch</h2>
+      <a href="mailto:vaishnavi@example.com">Email Me</a>
+      <a href="https://linkedin.com/in/vaishnavi" target="_blank">LinkedIn</a>
+      <a href="https://github.com/vaishnavi" target="_blank">GitHub</a>
+    </section>
+  </div>
+
+</
+::contentReference[oaicite:0]{index=0}
+```

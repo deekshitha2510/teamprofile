@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Totally Serious Profile</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(120deg, #1e3c72, #2a5298);
+            color: white;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            padding: 40px;
+        }
+
+        .card {
+            background: rgba(0,0,0,0.4);
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 0 25px rgba(0,0,0,0.5);
+            position: relative;
+        }
+
+        .warning {
+            position: absolute;
+            top: -12px;
+            right: -12px;
+            background: red;
+            color: white;
+            padding: 8px 14px;
+            border-radius: 12px;
+            font-size: 12px;
+            transform: rotate(8deg);
+        }
+
+        .profile-header {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+        }
+
+        .profile-pic {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            background: linear-gradient(45deg, #ff9a9e, #fad0c4);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 50px;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 36px;
+        }
+
+        .tagline {
+            opacity: 0.9;
+            font-style: italic;
+        }
+
+        .section {
+            margin-top: 30px;
+        }
+
+        .section h2 {
+            border-left: 5px solid #00ffd5;
+            padding-left: 10px;
+            color: #00ffd5;
+        }
+
+        .skills span {
+            display: inline-block;
+            background: #00ffd5;
+            color: black;
+            padding: 8px 14px;
+            margin: 6px;
+            border-radius: 20px;
+            font-size: 14px;
+            cursor: default;
+        }
+
+        .skills span:hover {
+            transform: scale(1.1) rotate(-2deg);
+        }
+
+        .random-box {
+            background: rgba(255,255,255,0.1);
+            padding: 15px;
+            border-radius: 12px;
+            margin-top: 10px;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 14px;
+            opacity: 0.7;
+        }
+
+        button {
+            background: #00ffd5;
+            border: none;
+            padding: 12px 22px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background: #00c9aa;
+            transform: scale(1.05);
+        }
+
+        #status {
+            margin-top: 10px;
+            font-style: italic;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="card">
+
+        <div class="warning">⚠ 100% Certified Chaos</div>
+
+        <!-- Header -->
+        <div class="profile-header">
+            <div class="profile-pic">
+                <img src="image.png" alt="Profile Picture" style="width: 100%; height: 100%; border-radius: 50%; object-fit: cover;">
+            </div>
+            <div>
+                <h1>Hello Hello</h1>
+                <p class="tagline">"Living life one semicolon at a time ;)"</p>
+                <p class="tagline">Currently debugging life 🐛</p>
+            </div>
+        </div>
+
+
+        <!-- About -->
+        <div class="section">
+            <h2>About Me</h2>
+            <p>
+                I am a highly advanced life form powered by ☕ coffee and bad decisions.
+                I write code that works <b>after</b> 1000+ claude code prompts.
+                Side effects include staring at the screen and whispering “why?”
+            </p>
+        </div>
+
+        <!-- Skills -->
+        <div class="section">
+            <h2>Skills (Allegedly)</h2>
+            <div class="skills">
+                <span>Sleeping Wizard 🧙‍♂️</span>
+                <span>Prompt Magician 🎩</span>
+                <span>Java Ninja ☕</span>
+                <span>Bug Manufacturer 🐞</span>
+                <span>Google Expert 🔍</span>
+                <span>Ctrl+C Ctrl+V Engineer 🧠</span>
+            </div>
+        </div>
+
+        <!-- Random Stuff -->
+        <div class="section">
+            <h2>Random Facts Nobody Asked For</h2>
+            <div class="random-box">🍕 Pizza with pineapple is crime</div>
+            <div class="random-box">💻 Code works perfectly when the deadline is gone</div>
+            <div class="random-box">🎧 Music improves code quality by 300% (scientifically unproven)</div>
+            <div class="random-box">🚀 One day this will be a “startup story”</div>
+        </div>
+
+        <!-- Secret Button -->
+        <div class="section">
+            <h2>⚠ Do NOT Click This</h2>
+            <button onclick="openSecret()">Click Me Anyway</button>
+            <div id="status"></div>
+        </div>
+
+        <div class="footer">
+            Built with questionable life choices  
+            <br>
+            © 2026 Totally Serious Profile™
+        </div>
+
+    </div>
+</div>
+
+<script>
+    function openSecret() {
+        const status = document.getElementById("status");
+
+        status.innerText = "🔍 Scanning your system...";
+        setTimeout(() => {
+            status.innerText = "📡 Connecting to NASA servers...";
+        }, 800);
+        setTimeout(() => {
+            status.innerText = "☀️ contacting sun...";
+        }, 800);
+        setTimeout(() => {
+            status.innerText = " 🚩🛕🐚🕉️🔱🪘 god just replied...";
+        }, 800);
+
+        setTimeout(() => {
+            status.innerText = "❌ Too late. You clicked it.";
+        }, 1600);
+
+        setTimeout(() => {
+            window.open("https://www.youtube.com/watch?v=dQw4w9WgXcQ", "_blank");
+        }, 2200);
+    }
+</script>
+
+</body>
+</html>
